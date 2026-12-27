@@ -66,8 +66,8 @@ O conversor de moedas é uma ferramenta útil no dia a dia para:
 1. Clone o repositório:
 
    ```bash
-   git clone <URL_DO_REPOSITORIO>
-   cd conversor_de_moedas
+   git clone https://github.com/sunHelen12/Conversor-de-Moedas.git
+   cd Conversor-de-Moedas/conversor_de_moedas
    ```
 
 2. Instale as dependências do projeto usando Maven:
@@ -76,10 +76,16 @@ O conversor de moedas é uma ferramenta útil no dia a dia para:
    mvn clean install
    ```
 
-3. Execute o programa:
+3. Crie uma chave gratuita em [ExchangeRate-API](https://www.exchangerate-api.com) e defina a variável de ambiente:
 
    ```bash
-   java -cp target/conversor-moedas-1.0-SNAPSHOT.jar code.helen.java.aplicacao.AplicacaoConversaoMoeda
+   export EXCHANGE_API_KEY="sua-chave"
+   ```
+
+4. Execute o programa:
+
+   ```bash
+   mvn compile exec:java -Dexec.mainClass=code.helen.java.aplicacao.AplicacaoConversaoMoeda
    ```
 
 ---

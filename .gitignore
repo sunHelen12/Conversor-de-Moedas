@@ -1,0 +1,23 @@
+### Compilação ###
+bin/
+target/
+out/
+*.class
+
+### Variáveis de ambiente ###
+.env
+.env.*
+!.env.example
+
+### IDEs ###
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+### Logs e sistema operacional ###
+*.log
+.DS_Store
+Thumbs.db
